@@ -6,6 +6,7 @@ permalink: /tags/
 
 ## 🎯 활용 Best Practice
 
+- 2026-12-02 [2026-12-02 AI 트렌드]({{ site.baseurl }}/2026/12/02/ai-trends.html)
 - 2026-12-01 [2026-12-01 AI 트렌드]({{ site.baseurl }}/2026/12/01/ai-trends.html)
 - 2026-11-30 [2026-11-30 AI 트렌드]({{ site.baseurl }}/2026/11/30/ai-trends.html)
 - 2026-11-29 [2026-11-29 AI 트렌드]({{ site.baseurl }}/2026/11/29/ai-trends.html)
@@ -40,6 +41,7 @@ permalink: /tags/
 
 ## 🤖 새로운 모델
 
+- 2026-12-02 [2026-12-02 AI 트렌드]({{ site.baseurl }}/2026/12/02/ai-trends.html)
 - 2026-12-01 [2026-12-01 AI 트렌드]({{ site.baseurl }}/2026/12/01/ai-trends.html)
 - 2026-11-29 [2026-11-29 AI 트렌드]({{ site.baseurl }}/2026/11/29/ai-trends.html)
 - 2026-11-28 [2026-11-28 AI 트렌드]({{ site.baseurl }}/2026/11/28/ai-trends.html)
@@ -66,6 +68,7 @@ permalink: /tags/
 
 ## ⚙️ LLM 서빙/인프라
 
+- 2026-12-02 [2026-12-02 AI 트렌드]({{ site.baseurl }}/2026/12/02/ai-trends.html)
 - 2026-11-30 [2026-11-30 AI 트렌드]({{ site.baseurl }}/2026/11/30/ai-trends.html)
 - 2026-11-29 [2026-11-29 AI 트렌드]({{ site.baseurl }}/2026/11/29/ai-trends.html)
 - 2026-11-28 [2026-11-28 AI 트렌드]({{ site.baseurl }}/2026/11/28/ai-trends.html)
@@ -90,6 +93,7 @@ permalink: /tags/
 
 ## 💰 수익화
 
+- 2026-12-02 [2026-12-02 AI 트렌드]({{ site.baseurl }}/2026/12/02/ai-trends.html)
 - 2026-11-30 [2026-11-30 AI 트렌드]({{ site.baseurl }}/2026/11/30/ai-trends.html)
 - 2026-11-27 [2026-11-27 AI 트렌드]({{ site.baseurl }}/2026/11/27/ai-trends.html)
 - 2026-11-22 [2026-11-22 AI 트렌드]({{ site.baseurl }}/2026/11/22/ai-trends.html)
