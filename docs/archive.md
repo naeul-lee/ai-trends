@@ -4,10 +4,11 @@ title: 아카이브
 permalink: /archive/
 ---
 
-총 32개의 리포트
+총 33개의 리포트
 
 ## 2026-12
 
+- **12-03** [2026-12-03 AI 트렌드]({{ site.baseurl }}/2026/12/03/ai-trends.html) — ServiceNow의 다국어 음성 에이전트 벤치마크에서 영어 대비 정확도가 평균 17점 낮았고, 한국어·일본어 격차가 가장 컸습니다. AWS는 팀이 함께 쓰는 에이전트 Kiro Crew를, NVIDIA는 위험 평가와 완화 효과 재측정을 묶은 Model Risk Bench를 공개했습니다. Cursor는 Grok Build로 이름을 바꿨습니다.
 - **12-02** [2026-12-02 AI 트렌드]({{ site.baseurl }}/2026/12/02/ai-trends.html) — AWS re:Invent 첫날, Amazon이 1.1T 오픈 웨이트 코딩 모델 Ergo와 함께 '에이전트 밖에서 규칙을 강제하는' Greenlight, 사용자별 지출 한도를 거는 Bedrock Gateway를 공개했습니다. 실무 쪽에서는 Claude의 5분 프롬프트 캐시 때문에 코딩 에이전트 비용의 약 23%가 '쉬는 시간'에 새고 있다는 분석과, 설정 변경만으로 에이전트 정확도를 크게 올린 IBM CUGA 사례가 나왔습니다.
 - **12-01** [2026-12-01 AI 트렌드]({{ site.baseurl }}/2026/12/01/ai-trends.html) — Anthropic(Dario Amodei)과 OpenAI가 같은 날 '프런티어 속도 조절'과 역량 단계별 안전 기준을 제안했고, Anthropic의 격자 암호 양자 공격 결과에 대해 암호 전문가 그룹(CIRG)이 초기 평가를 냈습니다. 실무 쪽에서는 '모델만큼 하네스가 중요하다'는 에이전트 하네스 가이드와, eval 실패 원인을 모델·하네스·과제 중 누구 탓인지 분류하는 NVIDIA AutoFA가 나왔습니다.
 
