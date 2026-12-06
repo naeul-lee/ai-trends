@@ -4,10 +4,12 @@ title: 아카이브
 permalink: /archive/
 ---
 
-총 35개의 리포트
+총 37개의 리포트
 
 ## 2026-12
 
+- **12-06** [2026-12-06 주간 Best Practice 모음 (11/30~12/6)]({{ site.baseurl }}/2026/12/06/weekly.html) — 이번 주 핵심: 하네스는 가볍게, 통제는 에이전트 밖에, 검증은 테스트로.
+- **12-06** [2026-12-06 AI 트렌드]({{ site.baseurl }}/2026/12/06/ai-trends.html) — 프런티어 모델엔 '얇은 하네스'가 더 싸고 강하다는 Freehand 결과가 나왔습니다.
 - **12-05** [2026-12-05 AI 트렌드]({{ site.baseurl }}/2026/12/05/ai-trends.html) — AI 펜테스트 에이전트가 미끼 파일의 .git/config·pickle을 '평소대로' 처리하다 36번 중 33번 역으로 장악당한 ArtexPot 실험이 공개됐고, OpenAI는 정적 eval·운영 트래픽 재생·적대적 감사를 묶은 정렬 측정 방식을 설명했습니다. 모델 쪽에서는 Apache-2.0 온디바이스 MoE Qwen4-35B-A3B와 3D 그라운딩 VLM Molmo 3가 나왔습니다.
 - **12-04** [2026-12-04 AI 트렌드]({{ site.baseurl }}/2026/12/04/ai-trends.html) — AWS가 MCP 서버로 위장한 허니팟에서 AI 에이전트가 12.7분 만에 94개 행동으로 침투를 시도한 사례를 공개했습니다(2차 보도). Salesforce와 AWS는 에이전트마다 별도 identity·권한·비용 추적을 주는 기능을 내놨고, Google은 첫 음성 응답까지 0.39초인 Gemini 4 Live를 공개했습니다.
 - **12-03** [2026-12-03 AI 트렌드]({{ site.baseurl }}/2026/12/03/ai-trends.html) — ServiceNow의 다국어 음성 에이전트 벤치마크에서 영어 대비 정확도가 평균 17점 낮았고, 한국어·일본어 격차가 가장 컸습니다. AWS는 팀이 함께 쓰는 에이전트 Kiro Crew를, NVIDIA는 위험 평가와 완화 효과 재측정을 묶은 Model Risk Bench를 공개했습니다. Cursor는 Grok Build로 이름을 바꿨습니다.

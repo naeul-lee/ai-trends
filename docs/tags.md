@@ -6,6 +6,8 @@ permalink: /tags/
 
 ## 🎯 활용 Best Practice
 
+- 2026-12-06 [2026-12-06 주간 Best Practice 모음 (11/30~12/6)]({{ site.baseurl }}/2026/12/06/weekly.html)
+- 2026-12-06 [2026-12-06 AI 트렌드]({{ site.baseurl }}/2026/12/06/ai-trends.html)
 - 2026-12-05 [2026-12-05 AI 트렌드]({{ site.baseurl }}/2026/12/05/ai-trends.html)
 - 2026-12-04 [2026-12-04 AI 트렌드]({{ site.baseurl }}/2026/12/04/ai-trends.html)
 - 2026-12-03 [2026-12-03 AI 트렌드]({{ site.baseurl }}/2026/12/03/ai-trends.html)
@@ -119,6 +121,7 @@ permalink: /tags/
 
 ## 🏢 업계 동향
 
+- 2026-12-06 [2026-12-06 AI 트렌드]({{ site.baseurl }}/2026/12/06/ai-trends.html)
 - 2026-12-03 [2026-12-03 AI 트렌드]({{ site.baseurl }}/2026/12/03/ai-trends.html)
 - 2026-12-01 [2026-12-01 AI 트렌드]({{ site.baseurl }}/2026/12/01/ai-trends.html)
 - 2026-11-30 [2026-11-30 AI 트렌드]({{ site.baseurl }}/2026/11/30/ai-trends.html)
@@ -145,6 +148,7 @@ permalink: /tags/
 
 ## 📚 주간 정리
 
+- 2026-12-06 [2026-12-06 주간 Best Practice 모음 (11/30~12/6)]({{ site.baseurl }}/2026/12/06/weekly.html)
 - 2026-11-29 [2026-11-29 주간 Best Practice 모음 (11/23~11/29)]({{ site.baseurl }}/2026/11/29/weekly.html)
 - 2026-11-22 [2026-11-22 주간 Best Practice 모음 (11/16~11/22)]({{ site.baseurl }}/2026/11/22/weekly.html)
 - 2026-11-15 [2026-11-15 주간 Best Practice 모음 (11/9~11/15)]({{ site.baseurl }}/2026/11/15/weekly.html)
