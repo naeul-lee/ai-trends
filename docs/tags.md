@@ -6,6 +6,8 @@ permalink: /tags/
 
 ## 🎯 활용 Best Practice
 
+- 2026-12-13 [2026-12-13 주간 Best Practice 모음 (12/7~12/13)]({{ site.baseurl }}/2026/12/13/weekly.html)
+- 2026-12-13 [2026-12-13 AI 트렌드]({{ site.baseurl }}/2026/12/13/ai-trends.html)
 - 2026-12-12 [2026-12-12 AI 트렌드]({{ site.baseurl }}/2026/12/12/ai-trends.html)
 - 2026-12-11 [2026-12-11 AI 트렌드]({{ site.baseurl }}/2026/12/11/ai-trends.html)
 - 2026-12-10 [2026-12-10 AI 트렌드]({{ site.baseurl }}/2026/12/10/ai-trends.html)
@@ -87,6 +89,7 @@ permalink: /tags/
 
 ## ⚙️ LLM 서빙/인프라
 
+- 2026-12-13 [2026-12-13 AI 트렌드]({{ site.baseurl }}/2026/12/13/ai-trends.html)
 - 2026-12-10 [2026-12-10 AI 트렌드]({{ site.baseurl }}/2026/12/10/ai-trends.html)
 - 2026-12-09 [2026-12-09 AI 트렌드]({{ site.baseurl }}/2026/12/09/ai-trends.html)
 - 2026-12-08 [2026-12-08 AI 트렌드]({{ site.baseurl }}/2026/12/08/ai-trends.html)
@@ -137,6 +140,7 @@ permalink: /tags/
 
 ## 🏢 업계 동향
 
+- 2026-12-13 [2026-12-13 AI 트렌드]({{ site.baseurl }}/2026/12/13/ai-trends.html)
 - 2026-12-12 [2026-12-12 AI 트렌드]({{ site.baseurl }}/2026/12/12/ai-trends.html)
 - 2026-12-11 [2026-12-11 AI 트렌드]({{ site.baseurl }}/2026/12/11/ai-trends.html)
 - 2026-12-10 [2026-12-10 AI 트렌드]({{ site.baseurl }}/2026/12/10/ai-trends.html)
@@ -170,6 +174,7 @@ permalink: /tags/
 
 ## 📚 주간 정리
 
+- 2026-12-13 [2026-12-13 주간 Best Practice 모음 (12/7~12/13)]({{ site.baseurl }}/2026/12/13/weekly.html)
 - 2026-12-06 [2026-12-06 주간 Best Practice 모음 (11/30~12/6)]({{ site.baseurl }}/2026/12/06/weekly.html)
 - 2026-11-29 [2026-11-29 주간 Best Practice 모음 (11/23~11/29)]({{ site.baseurl }}/2026/11/29/weekly.html)
 - 2026-11-22 [2026-11-22 주간 Best Practice 모음 (11/16~11/22)]({{ site.baseurl }}/2026/11/22/weekly.html)
