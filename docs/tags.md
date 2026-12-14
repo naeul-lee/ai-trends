@@ -6,6 +6,7 @@ permalink: /tags/
 
 ## 🎯 활용 Best Practice
 
+- 2026-12-14 [2026-12-14 AI 트렌드]({{ site.baseurl }}/2026/12/14/ai-trends.html)
 - 2026-12-13 [2026-12-13 주간 Best Practice 모음 (12/7~12/13)]({{ site.baseurl }}/2026/12/13/weekly.html)
 - 2026-12-13 [2026-12-13 AI 트렌드]({{ site.baseurl }}/2026/12/13/ai-trends.html)
 - 2026-12-12 [2026-12-12 AI 트렌드]({{ site.baseurl }}/2026/12/12/ai-trends.html)
@@ -140,6 +141,7 @@ permalink: /tags/
 
 ## 🏢 업계 동향
 
+- 2026-12-14 [2026-12-14 AI 트렌드]({{ site.baseurl }}/2026/12/14/ai-trends.html)
 - 2026-12-13 [2026-12-13 AI 트렌드]({{ site.baseurl }}/2026/12/13/ai-trends.html)
 - 2026-12-12 [2026-12-12 AI 트렌드]({{ site.baseurl }}/2026/12/12/ai-trends.html)
 - 2026-12-11 [2026-12-11 AI 트렌드]({{ site.baseurl }}/2026/12/11/ai-trends.html)
