@@ -6,6 +6,7 @@ permalink: /tags/
 
 ## 🎯 활용 Best Practice
 
+- 2026-12-18 [2026-12-18 AI 트렌드]({{ site.baseurl }}/2026/12/18/ai-trends.html)
 - 2026-12-17 [2026-12-17 AI 트렌드]({{ site.baseurl }}/2026/12/17/ai-trends.html)
 - 2026-12-16 [2026-12-16 AI 트렌드]({{ site.baseurl }}/2026/12/16/ai-trends.html)
 - 2026-12-15 [2026-12-15 AI 트렌드]({{ site.baseurl }}/2026/12/15/ai-trends.html)
@@ -58,6 +59,7 @@ permalink: /tags/
 
 ## 🤖 새로운 모델
 
+- 2026-12-18 [2026-12-18 AI 트렌드]({{ site.baseurl }}/2026/12/18/ai-trends.html)
 - 2026-12-17 [2026-12-17 AI 트렌드]({{ site.baseurl }}/2026/12/17/ai-trends.html)
 - 2026-12-16 [2026-12-16 AI 트렌드]({{ site.baseurl }}/2026/12/16/ai-trends.html)
 - 2026-12-15 [2026-12-15 AI 트렌드]({{ site.baseurl }}/2026/12/15/ai-trends.html)
@@ -149,6 +151,7 @@ permalink: /tags/
 
 ## 🏢 업계 동향
 
+- 2026-12-18 [2026-12-18 AI 트렌드]({{ site.baseurl }}/2026/12/18/ai-trends.html)
 - 2026-12-17 [2026-12-17 AI 트렌드]({{ site.baseurl }}/2026/12/17/ai-trends.html)
 - 2026-12-16 [2026-12-16 AI 트렌드]({{ site.baseurl }}/2026/12/16/ai-trends.html)
 - 2026-12-15 [2026-12-15 AI 트렌드]({{ site.baseurl }}/2026/12/15/ai-trends.html)
